@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.kamoliddintursunbiyev_web.twa",
+    "sha256_cert_fingerprints": ["87:D8:53:82:B6:2D:B4:06:C0:BC:87:6E:67:AE:2C:36:B4:CA:DA:DC:1E:9E:55:D9:8D:32:1B:4A:F8:07:2B:CF"]
+  }
+}]
