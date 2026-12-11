@@ -1,1 +1,63 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/eco-kassa/"><title>Eco Aroma</title><a href="/eco-kassa/">Eco Aroma Kassa</a>
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco Aroma Kassa</title>
+<meta name="description" content="Eco Aroma Kassa — do'kon uchun POS kassa, Telegram do'kon va bot. PWA: kompyuterda, brauzerda va telefonda ishlaydi.">
+<meta property="og:title" content="Eco Aroma Kassa">
+<meta property="og:description" content="POS kassa, Telegram do'kon va bot — bitta tizimda. Onlayn va oflayn ishlaydi.">
+<meta property="og:type" content="website">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.55;
+         background:#f6f7f9; color:#17202a; }
+  @media (prefers-color-scheme: dark) { body { background:#101418; color:#e8edf2; } .card { background:#1a2129 !important; } }
+  .wrap { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:2.2rem; margin:0 0 8px; }
+  .sub { font-size:1.1rem; opacity:.85; margin:0 0 32px; }
+  .btn { display:inline-block; background:#2e7d52; color:#fff; text-decoration:none; font-weight:600;
+         padding:14px 26px; border-radius:12px; margin-bottom:36px; }
+  .btn:hover { background:#256a45; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:#fff; border-radius:14px; padding:20px; }
+  .card h2 { font-size:1.05rem; margin:0 0 6px; }
+  .card p { margin:0; opacity:.85; font-size:.95rem; }
+  footer { margin-top:44px; font-size:.9rem; opacity:.7; }
+  a { color:#2e7d52; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Eco Aroma Kassa</h1>
+  <p class="sub">Do'kon uchun bitta tizim: kassa (POS), Telegram do'kon va rahbar boti.
+     Kompyuterda, brauzerda va telefonda ishlaydi — internetsiz ham, qaytganda sinxronlanadi.</p>
+
+  <a class="btn" href="/eco-kassa/">Kassani ochish</a>
+
+  <div class="grid">
+    <section class="card">
+      <h2>POS kassa</h2>
+      <p>Sotuv, tovarlar, qoldiq, chek va yorliq chop etish, inventarizatsiya, hisobotlar va zaxira/tiklash.</p>
+    </section>
+    <section class="card">
+      <h2>Telegram do'kon</h2>
+      <p>Katalog, savat va buyurtma — Mini App ichida. Buyurtma holati bot orqali mijozga yetib boradi.</p>
+    </section>
+    <section class="card">
+      <h2>Rahbar boti</h2>
+      <p>Yangi tovar, rasxod, ogohlantirishlar, kunlik ovozli hisobot va tungi zaxira fayllari.</p>
+    </section>
+    <section class="card">
+      <h2>Onlayn + oflayn</h2>
+      <p>Ma'lumotlar Firebase Firestore'da saqlanadi; internet uzilsa kassa ishlashda davom etadi.</p>
+    </section>
+  </div>
+
+  <footer>
+    Kod: <a href="https://github.com/kamoliddintursunbiyev-web/eco-kassa">github.com/kamoliddintursunbiyev-web/eco-kassa</a>
+  </footer>
+</main>
+</body>
+</html>
